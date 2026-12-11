@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-formula-reference",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Searchable reference of the physics and chemistry formulas on the Thanawiya course, with symbols and units, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
